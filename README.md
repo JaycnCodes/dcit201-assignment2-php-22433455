@@ -37,3 +37,21 @@ Phone instanceof ElectronicItem: bool(true)
 Phone instanceof Product: bool(true)
 Parent of SmartPhone: ElectronicItem
 Parent of ElectronicItem: Product
+
+Question 2 error:
+Fatal error: Cannot override final method Product::getSku() in C:\Users\Kawuk\PhpstormProjects\dcit201-assignment2-php-22433455\q2-inheritance\FoodItem.php on line 23
+Stack trace:
+#0 C:\Users\Kawuk\PhpstormProjects\dcit201-assignment2-php-22433455\q2-inheritance\index.php(5): require_once()
+#1 {main}
+
+
+Question 3 output:
+PS C:\Users\Kawuk\PhpstormProjects\dcit201-assignment2-php-22433455\q3-polymorphism> C:\xampp\php\php.exe index.php
+Amount: GHS 200.00 | Method: Mobile Money (MTN 0245567219) | Fee: GHS 2.00 |  Total: GHS 202.00
+Amount: GHS 200.00 | Method: Card ending 1732 | Fee: GHS 5.00 |  Total: GHS 205.00
+Amount: GHS 200.00 | Method: Cash | Fee: GHS 0.00 |  Total: GHS 200.00
+Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 |  Total: GHS 203.50
+
+Total Fees:GHS 10.50
+
+Invalid number rejected: Phone must be 10 digits starting with 0.
